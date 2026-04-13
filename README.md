@@ -45,7 +45,7 @@ Si el servicio B se apaga o falla, el servicio a sigue operando con normalidad. 
 ## Cómo levantar el proyecto
 ```bash
 # 1. Clonar el repositorio
-git clone [AQUÍ_PONDRÁS_EL_LINK_DE_TU_GITHUB_MÁS_AL_RATO]
+git clone https://github.com/Bycar1/carolina-hermosillo-microservicios.git
 
 # 2. Entrar a la carpeta
 cd carolina-hermosillo-microservicios/microservicios
